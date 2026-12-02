@@ -64,6 +64,7 @@
     ]},
     { "id": "extensions", "zh": "扩展与验证", "en": "Extensions and validation", "items": [
       ["extensions", "扩展方式与 Skill 加载", "Extensions and Skill loading"],
+      ["plugins", "Android 插件 SDK", "Android plugin SDK"],
       ["pet-runtime", "桌宠模块与生命周期钩子", "Pet modules and lifecycle hooks"],
       ["testing", "测试与调试", "Testing and debugging"],
       ["documentation", "维护文档与导航", "Maintain docs and navigation"]

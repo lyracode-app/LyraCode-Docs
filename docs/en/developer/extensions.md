@@ -7,6 +7,7 @@ Choose by purpose, then use the relevant API guide. Skills, external tools and p
 | Mechanism | Purpose | Entry | API guide |
 | --- | --- | --- | --- |
 | Skill | Procedures, checklists, conventions | `SKILL.md` and references | This page |
+| ComboLite APK | Appearance, tools, chat protocols, model hooks, and inter-plugin services | Settings → Plugins | [Android plugin SDK](/en/developer/plugins) |
 | MCP client/server | External tools or phone-tool exposure | HTTP(S), JSON-RPC | [MCP](/en/developer/mcp) |
 | API 2 pet | Floating appearance, animation, feedback | ZIP and ES module | [Pet runtime](/en/developer/pet-runtime) |
 | Built-in tool | Platform/application capability | Kotlin schema/Handler | [Tools](/en/developer/agent-tools) |

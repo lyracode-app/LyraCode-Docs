@@ -7,6 +7,7 @@
 | 方式 | 适合目标 | 入口 | 详细接口 |
 | --- | --- | --- | --- |
 | Skill | 流程、检查清单和项目约定 | `SKILL.md` 与参考文件 | 本页 |
+| ComboLite APK | 应用外观、工具、聊天协议、模型请求钩子和插件间服务 | 设置 → 插件 | [Android 插件 SDK](/developer/plugins) |
 | MCP 客户端/服务端 | 外部业务工具或开放手机工具 | HTTP(S)、JSON-RPC | [MCP](/developer/mcp) |
 | API 2 桌宠 | 悬浮外观、动画和状态反馈 | ZIP、ES module | [桌宠运行时](/developer/pet-runtime) |
 | 内置工具 | 平台或应用能力 | Kotlin schema/Handler | [工具接入](/developer/agent-tools) |
